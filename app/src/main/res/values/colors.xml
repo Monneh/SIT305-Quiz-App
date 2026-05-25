@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_background">#FFFFFF</color>
+    <color name="text_primary">#1C1C1C</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="button_grey">#F5F5F5</color>
+    <color name="button_grey_dark">#222222</color>
+    <color name="answer_selected">#EEEEEE</color>
+    <color name="answer_correct">#DDF6DF</color>
+    <color name="answer_incorrect">#FFE4E4</color>
+    <color name="progress_tint">#000000</color>
+    <color name="danger">#FF3B3B</color>
+    <color name="success">#46A758</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
